@@ -22,4 +22,8 @@ Advertising spend had a strong positive correlation with the number of leads (0.
 
 ## Interactive Dashboard
 
-[View the dashboard on Tableau Public] https://public.tableau.com/shared/JK4RHFMK6?:display_count=n&:origin=viz_share_link
+ <img width="2061" height="1063" alt="Facebook   Google Performance Dashboard" src="https://github.com/user-attachments/assets/03d099c0-51a9-4111-bc77-2f1229b10133" />
+
+
+[View the dashboard on Tableau Public](https://public.tableau.com/...)
+
