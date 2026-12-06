@@ -1,4 +1,4 @@
-# Facebook-Google-Advertising-Performance-Analysis
+# Facebook Google Advertising Performance Analysis
 
 ## Tools
 
